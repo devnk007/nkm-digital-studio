@@ -1,2 +1,0 @@
-# nkm-digital-studio
-Nkmdigital
